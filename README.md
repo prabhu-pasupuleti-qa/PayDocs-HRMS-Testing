@@ -99,4 +99,5 @@ This repository contains sanitized manual testing documentation and ongoing Sele
 - **Location:** Hyderabad, India
 - **Email:** prabhupasupuletiqa@gmail.com
 - **Mobile:** 9494218492
+- **LinkedIn:** https://www.linkedin.com/in/pasupuleti-kumar-6b692a16b/
 - **GitHub:** https://github.com/prabhu-pasupuleti-qa
