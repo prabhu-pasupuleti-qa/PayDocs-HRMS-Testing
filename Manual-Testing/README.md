@@ -21,3 +21,13 @@ PayDocs HRMS
 - End-to-End Testing
 - Web Application Testing
 - Mobile Application Testing
+
+## Test Environment & Tools
+
+### Browsers
+- Google Chrome
+- Microsoft Edge
+
+### Platforms
+- Web Application
+- Mobile Application
