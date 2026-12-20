@@ -1,7 +1,10 @@
-# PayDocs HRMS – Manual & Automation Testing
+# PayDocs HRMS – QA Testing Portfolio
 
 ## Project Overview
-PayDocs is an HRMS (Human Resource Management System) application. This project covers testing of its India and US versions across web and mobile platforms.
+
+This repository showcases my Quality Assurance (QA) testing experience and learning journey through manual testing, Selenium automation, and API testing of the PayDocs HRMS application.
+
+It includes manual testing documentation and progressively developed automation and API testing practice projects.
 
 ## Application Modules Tested
 - Company Management
@@ -42,8 +45,14 @@ PayDocs is an HRMS (Human Resource Management System) application. This project 
 - Validate API responses and business rules.
 - Maintain reusable and structured automation scripts.
 
+## Project Status
+
+- Manual Testing Documentation: Completed
+- Selenium Automation: In Progress
+- API Testing with Postman: In Progress
+  
 ## Project Scope
-This repository contains sanitized manual testing documentation, Selenium automation scripts, API testing collections, and related QA documentation for learning and portfolio demonstration purposes.
+This repository contains sanitized manual testing documentation and ongoing Selenium automation and API testing practice projects for QA portfolio demonstration.
 
 **Note:** This is an independent portfolio project. No confidential company data, proprietary source code, or internal application information is included.
 
