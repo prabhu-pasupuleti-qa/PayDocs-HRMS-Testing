@@ -90,3 +90,13 @@ This repository contains sanitized manual testing documentation and ongoing Sele
 - [Manual Testing](Manual-Testing/README.md)
 - [Selenium Automation](Selenium-Automation/README.md)
 - [API Testing](API-Testing/README.md)
+
+## 👤 Personal Details
+
+- **Name:** Pasupuleti Prabhu Kumar
+- **Professional Title:** QA Engineer | Manual & Automation Testing
+- **Experience:** 3 Years
+- **Location:** Hyderabad, India
+- **Email:** prabhupasupuletiqa@gmail.com
+- **Mobile:** 9494218492
+- **GitHub:** https://github.com/prabhu-pasupuleti-qa
