@@ -84,3 +84,9 @@ This repository contains sanitized manual testing documentation and ongoing Sele
 - Performed functional and regression testing.
 - Identified, documented, and reported defects.
 - Verified application behavior across web and mobile platforms.
+
+## Project Navigation
+
+- [Manual Testing](Manual-Testing/README.md)
+- [Selenium Automation](Selenium-Automation/README.md)
+- [API Testing](API-Testing/README.md)
